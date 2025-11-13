@@ -1,0 +1,41 @@
+table{
+    border: 1px solid black;
+    margin: auto;
+    width: 60%;
+    border-collapse: collapse;
+}
+
+
+caption{
+    background-color: darkblue;
+    font-weight: bold;
+    text-align: center;
+    font-size: 20px;
+    color: white;
+    border: 1px solid black;
+    
+}
+tbody{
+    font-size: 16px;
+}
+
+tbody td:nth-child(1){
+    text-align: left;
+    
+
+}
+
+
+thead{
+    background-color: aqua;
+}
+tfoot tr {
+    border-top: 2px solid black;
+    font-weight: bold;
+}
+
+
+td{
+    text-align: right;
+    padding-right: 10px;
+}
